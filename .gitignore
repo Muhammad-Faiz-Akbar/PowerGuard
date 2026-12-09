@@ -1,0 +1,14 @@
+# Arduino / IDE
+build/
+*.elf
+*.hex
+*.bin
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Berkas data dari kartu SD
+LOG.CSV
