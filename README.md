@@ -5,6 +5,8 @@
 | Muhammad Faiz akbar | 2404111010059 |
 | Salsa Meizira | ## |
 | Rafid Muyassar | ## |
+
+
 Alat proteksi listrik berbasis Arduino Uno. PowerGuard memantau **tegangan listrik PLN** dan **suhu**, lalu memutus beban lewat relay dan membunyikan alarm kalau nilainya keluar dari batas aman.
 
 > **Peringatan keselamatan.** Proyek ini menyentuh listrik 220V yang bisa menyebabkan sengatan dan kebakaran. PowerGuard adalah **proyek belajar** dan **bukan pengganti** MCB, RCD, atau perangkat proteksi bersertifikat. Baca [docs/05-listrik-220v.md](docs/05-listrik-220v.md) sebelum menyentuh bagian 220V, dan minta orang yang paham listrik memeriksanya sebelum dicolok.
